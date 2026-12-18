@@ -1,0 +1,9 @@
+# web-starter (nlaurent-dev) local ignores
+node_modules/
+dist/
+.DS_Store
+.idea/
+coverage/
+*.bak
+.vscode/
+.cache/
